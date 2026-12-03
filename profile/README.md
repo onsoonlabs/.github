@@ -7,13 +7,13 @@ We make apps you use every day. See them all at [onsoonlabs.com](https://onsoonl
 | **Wondrop**: a shelf to park the files you're dragging | macOS | Beta | [Site](https://wondrop.onsoonlabs.com/) |
 | **Topki**: a Korean keyboard with a unique layout of its own, plus nine familiar layouts to try | iPhone | Coming soon | [Site](https://onsoonlabs.com/en/topki/) |
 | **Overwater**: a daily planner built around the weather | iPhone | Coming soon | [Site](https://onsoonlabs.com/en/overwater/) |
-| **Nabi Markdown**: practice Markdown syntax fast, like a game | Web | | [Site](https://onsoonlabs.com/en/nabi-markdown/) · [Source](https://github.com/jiwonschol/nabimd) |
-| **Wonboard**: a writing tool that uploads your photos and files to your own ChatGPT account | Any browser | Beta | [Site](https://onsoonlabs.com/en/wonboard/) · [Source](https://github.com/jiwonschol/wonboard) |
+| **Nabi Markdown**: practice Markdown syntax fast, like a game | Web | | [Site](https://onsoonlabs.com/en/nabi-markdown/) · [Source](https://github.com/onsoonlabs/nabimd) |
+| **Wonboard**: a writing tool that uploads your photos and files to your own ChatGPT account | Any browser | Beta | [Site](https://onsoonlabs.com/en/wonboard/) · [Source](https://github.com/onsoonlabs/wonboard) |
 
 ## Open source
 
-- [nabimd](https://github.com/jiwonschol/nabimd): Nabi Markdown, a game for practicing Markdown syntax fast.
-- [wonboard](https://github.com/jiwonschol/wonboard): Wonboard, the board server and client in one repository.
-- [pado](https://github.com/jiwonschol/pado): keeps a copy of the work your coding agents haven't committed yet. Prototype.
+- [nabimd](https://github.com/onsoonlabs/nabimd): Nabi Markdown, a game for practicing Markdown syntax fast.
+- [wonboard](https://github.com/onsoonlabs/wonboard): Wonboard, the board server and client in one repository.
+- [pado](https://github.com/onsoonlabs/pado): keeps a copy of the work your coding agents haven't committed yet. Prototype.
 
 한국어 소개는 [onsoonlabs.com](https://onsoonlabs.com)에 있습니다. 문의는 [문의하기](https://onsoonlabs.com/contact/)로 보내 주세요.
