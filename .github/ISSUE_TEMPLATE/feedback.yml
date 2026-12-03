@@ -1,0 +1,34 @@
+name: 문제·건의 / Problem or suggestion
+description: 잘못된 점이나 바라는 점을 알려 주세요. Tell us what went wrong or what you'd like.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 저장소는 이슈로만 의견을 받습니다. 개인정보는 쓰지 말아 주세요. 보안 문제는 여기 말고 **Security** 탭의 **Report a vulnerability**로 비공개로 알려 주세요.
+
+        This repository takes feedback through issues only. Please leave out personal information. Report security problems privately from the **Security** tab (**Report a vulnerability**), not here.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류 / Kind
+      options:
+        - 문제 / Something is wrong
+        - 건의 / Suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇인가요? / What is it?
+      description: 무슨 일이 있었는지, 또는 무엇을 바라는지 / What happened, or what you'd like
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: 어디서요? / Where?
+      description: 화면, 기기, 브라우저나 운영체제 / Screen, device, browser or OS
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 것 / What you expected
